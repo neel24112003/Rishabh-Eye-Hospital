@@ -67,8 +67,8 @@ export default function Navbar({ onOpenAppointment }) {
       <div
         className={`transition-all duration-300 ${
           scrolled
-            ? 'py-2.5 bg-[#070C14]/95 backdrop-blur-2xl border-b border-[#35A6B7]/30 shadow-2xl shadow-[#070C14]'
-            : 'py-4 bg-[#070C14]/60 backdrop-blur-md border-b border-transparent'
+            ? 'py-1.5 bg-[#070C14] backdrop-blur-2xl border-b border-[#35A6B7]/30 shadow-2xl shadow-[#070C14]'
+            : 'py-2.5 bg-[#070C14]/60 backdrop-blur-md border-b border-transparent'
         }`}
       >
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3 xl:gap-6">
@@ -81,7 +81,7 @@ export default function Navbar({ onOpenAppointment }) {
             <img
               src="/images/logo.png"
               alt="Rishabh Eyecare Hospital"
-              className="h-11 sm:h-13 lg:h-14 xl:h-16 w-auto max-w-[220px] sm:max-w-[280px] lg:max-w-[330px] xl:max-w-[380px] object-contain group-hover:scale-105 transition-transform duration-300"
+              className="w-[180px] sm:w-[200px] lg:w-[210px] xl:w-[220px] h-auto object-contain group-hover:scale-105 transition-transform duration-300"
             />
           </a>
 
