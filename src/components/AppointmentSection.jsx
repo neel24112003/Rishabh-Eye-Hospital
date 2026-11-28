@@ -109,9 +109,6 @@ export default function AppointmentSection() {
                 <p className="text-xs text-slate-400">Direct Email & OPD Confirmation Sent Instantly</p>
               </div>
 
-              <span className="px-3 py-1 rounded-full text-[11px] font-mono font-bold bg-[#B8ED78]/20 text-[#B8ED78] border border-[#B8ED78]/40 shrink-0">
-                🟢 OPD OPEN
-              </span>
             </div>
 
             {bookingSubmitted ? (
