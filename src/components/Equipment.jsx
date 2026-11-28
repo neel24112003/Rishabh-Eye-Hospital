@@ -218,15 +218,6 @@ export default function Equipment() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-black/20" />
                   
-                  {/* Number Badge Top Left */}
-                  <span className="absolute top-3 left-3 px-3 py-1 rounded-xl text-xs font-mono font-extrabold bg-[#B8ED78] text-slate-950 shadow-lg border border-white/30">
-                    #{item.id}
-                  </span>
-
-                  {/* Category Badge Overlay Top Right */}
-                  <span className="absolute top-3 right-3 px-3 py-1 rounded-full text-[11px] font-bold bg-slate-950/85 text-[#B8ED78] border border-[#B8ED78]/40 backdrop-blur-md">
-                    {item.category}
-                  </span>
                 </div>
 
                 <h3 className="font-display text-lg font-extrabold text-white group-hover:text-[#B8ED78] transition-colors mb-2 leading-snug">
