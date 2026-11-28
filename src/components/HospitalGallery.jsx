@@ -145,13 +145,6 @@ export default function HospitalGallery() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#070C14] via-[#070C14]/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity" />
 
-                {/* Top Category Badge */}
-                <div className="absolute top-4 left-4 z-10">
-                  <span className="px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#070C14]/85 text-[#B8ED78] border border-[#B8ED78]/40 backdrop-blur-md shadow-lg">
-                    {item.categoryLabel}
-                  </span>
-                </div>
-
                 {/* Hover Maximize Icon Button */}
                 <div className="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-[#070C14]/80 text-white border border-white/20 backdrop-blur-md flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 group-hover:scale-110">
                   <Maximize2 className="w-4 h-4 text-[#B8ED78]" />
