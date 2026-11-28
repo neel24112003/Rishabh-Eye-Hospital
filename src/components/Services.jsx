@@ -214,7 +214,6 @@ export default function Services({ onOpenAppointment }) {
         {/* Hospital Services Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mb-20">
           {hospitalServices.map((service, index) => {
-            const IconComp = service.icon;
             return (
               <motion.div
                 key={service.id}
@@ -234,13 +233,6 @@ export default function Services({ onOpenAppointment }) {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-black/30" />
                     
-                    <span className="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-slate-950/85 text-[#B8ED78] border border-[#B8ED78]/40 backdrop-blur-md">
-                      {service.badge}
-                    </span>
-
-                    <div className="absolute bottom-2.5 left-2.5 w-8 h-8 rounded-xl bg-[#070C14]/90 border border-[#35A6B7]/40 flex items-center justify-center text-[#B8ED78]">
-                      <IconComp className="w-4 h-4 text-[#B8ED78]" />
-                    </div>
                   </div>
 
                   <h4 className="font-display text-base font-bold text-white group-hover:text-[#B8ED78] transition-colors mb-2 leading-snug">
@@ -283,7 +275,6 @@ export default function Services({ onOpenAppointment }) {
         {/* Eye Surgeries Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {eyeSurgeries.map((service, index) => {
-            const IconComp = service.icon;
             return (
               <motion.div
                 key={service.id}
@@ -303,13 +294,6 @@ export default function Services({ onOpenAppointment }) {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-black/30" />
                     
-                    <span className="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-slate-950/85 text-[#B8ED78] border border-[#B8ED78]/40 backdrop-blur-md">
-                      {service.badge}
-                    </span>
-
-                    <div className="absolute bottom-2.5 left-2.5 w-8 h-8 rounded-xl bg-[#070C14]/90 border border-[#35A6B7]/40 flex items-center justify-center text-[#B8ED78]">
-                      <IconComp className="w-4 h-4 text-[#B8ED78]" />
-                    </div>
                   </div>
 
                   <h4 className="font-display text-base font-bold text-white group-hover:text-[#B8ED78] transition-colors mb-2 leading-snug">
